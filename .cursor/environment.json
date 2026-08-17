@@ -1,0 +1,17 @@
+{
+  "name": "connect-four-front",
+  "install": "yarn install --frozen-lockfile",
+  "ports": [
+    {
+      "name": "vite dev server",
+      "port": 5173
+    }
+  ],
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "yarn dev --host 0.0.0.0",
+      "description": "Vite dev server for the Connect Four front-end (http://localhost:5173)."
+    }
+  ]
+}
